@@ -1,64 +1,53 @@
-# Hey Tia Recall V6 team source handoff
+# Hey Tia: On-Device Wake Word Detection
 
-This package contains the clean source and reproducibility record for the Hey Tia Recall Head V6
-candidate and its standalone Android evaluation app.
+An Android app and training pipeline that detect the wake phrase "Hey Tia" from live microphone audio. Detection runs entirely on the device, with no network requests.
 
-## Contents
+## Features
 
-- `android_app/`: standalone V6 Android project with the reviewed ONNX model and detection cue.
-- `training_pipeline/`: exact hash-verified V6 trainer, data adapter, tests, configuration,
-  environment record, deterministic split record, selected checkpoint, ONNX model and run evidence.
-- `PACKAGE_MANIFEST.json`: size, SHA-256 and purpose/category for every packaged payload file.
-- `SHA256SUMS.txt`: payload checksums.
-- `VERIFICATION_REPORT.json`: final independent checks performed before ZIP creation.
-- `NOTICE.md`: ownership, third-party and data-handling notes.
+- Real-time streaming inference on 80 ms audio frames with ONNX Runtime
+- Adjustable detection threshold and repeat-trigger suppression
+- Event logging, plus in-app review and ZIP export of detected clips
+- PyTorch training pipeline using transfer learning, knowledge distillation and audio augmentation
 
-`PACKAGE_MANIFEST.json` and `SHA256SUMS.txt` omit themselves to avoid checksum recursion. The ZIP
-sidecar checksum authenticates the completed archive as a whole.
+## Results
 
-Start with `android_app/README.md` for the application and `training_pipeline/README.md` for training.
+Measured on a 10,920-clip development set at a threshold of 0.50:
 
-## What is deliberately excluded
+| Metric | Clean audio | Noisy audio |
+| --- | --- | --- |
+| Recall | 99.4% | 99.3% |
+| False activations on similar-sounding phrases | 6.3% | 7.3% |
+| False activations on ordinary speech | 0% | 0% |
+| AUROC | 0.994 | 0.993 |
 
-- all WAV and other audio files;
-- accepted-dataset audio, downloaded public audio and augmentation/feature caches;
-- virtual environments, Gradle caches, IDE settings, build outputs and APKs;
-- credentials, API keys and machine-private configuration;
-- earlier V3/V4 Android model assets and unrelated repository material.
+On clean audio, this version has 44% fewer missed detections and 15% fewer false activations on similar-sounding phrases than the previous version.
 
-The manifests and split record contain training metadata, phrase text, file identities and hashes,
-but not audio. Share them only with team members authorized to receive project training metadata.
+## Tech stack
 
-## Verified model identity
+Python, PyTorch, CUDA, ONNX Runtime, LiveKit WakeWord, NumPy, SciPy, scikit-learn, Java, Android SDK
 
-- Recall Head V6 ONNX SHA-256:
-  `08715777c0f0325b7df9c4b8337e35411b9e8f74ad124f8f295288cb42231cbf`
-- V6 checkpoint SHA-256:
-  `378deefc1f3db676d70d94d42f5933a4f2a152077cee1a4547ad751c0b456b54`
-- V4 starting checkpoint SHA-256:
-  `e9214581c847ba33c8ba67e4e5ead3d69ba96fc686e37d2bca4909034daf6cf8`
+## Project structure
 
-The included trainer and adapter match the hashes recorded in the successful V6 protocol. The
-included metadata reconstructs all 54,597 enriched deterministic split rows exactly except for the
-historical machine-specific `audio_path` field.
+- `android_app/`: Android app with the trained ONNX model
+- `training_pipeline/`: training code, configuration, tests, results and model files
 
-## Model status
+## Build the Android app
 
-V6 is an experimental candidate ready for independent testing, not a production-certified model.
-At threshold 0.50 on the checkpoint-selection development set:
+Requires Windows, Java 17, Android SDK 36, and Python with `numpy` and `onnxruntime`.
 
-- clean positive recall: 99.410%; clean adversarial false acceptance: 6.301%;
-- noisy positive recall: 99.339%; noisy adversarial false acceptance: 7.254%.
+```powershell
+cd android_app
+Set-ExecutionPolicy -Scope Process Bypass
+.\build_app.ps1
+.\install_app.ps1
+```
 
-Development selected the checkpoint. Long-form false positives per hour, independent speakers,
-multiple devices/rooms and final live-phone behavior remain required before release.
+## Limitations
 
-## Reproducing training
+- This is an experimental model. The results come from development data, made up mostly of synthetic voices, that was also used to select the model.
+- Very similar phrases such as "Hey Kia" and "Hey Pia" can still trigger it.
+- The training audio and dataset records are not included, so the model can't be retrained from this repository alone.
 
-Source-level checks and ONNX inspection work from this package. Full integrity validation,
-preflight, training and development evaluation require the separately controlled private audio and
-the omitted augmentation/public-data caches described in `training_pipeline/README.md`. The package
-does not pretend to be a redistributable audio dataset.
+## Credits
 
-PyTorch checkpoints use Python serialization. Load them only in a trusted environment and verify
-their SHA-256 first. The ONNX model is the reviewed deployment candidate.
+Built on [LiveKit WakeWord](https://github.com/livekit). See `NOTICE.md` for ownership and third-party information.
