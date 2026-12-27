@@ -1,0 +1,382 @@
+{
+  "schema": "hey-tia-v6-training-source-handoff-manifest-v1",
+  "created_local": "2026-11-25T16:14:12+05:30",
+  "source_run": "run_20261124_092007_c60b29",
+  "file_count_excluding_manifest": 62,
+  "total_bytes_excluding_manifest": 136547875,
+  "self_reference_policy": "MANIFEST.json omits itself; SHA256SUMS.txt covers every payload file other than MANIFEST.json and SHA256SUMS.txt.",
+  "files": [
+    {
+      "path": "artifacts/best_uncalibrated.pt",
+      "size_bytes": 7355128,
+      "sha256": "378deefc1f3db676d70d94d42f5933a4f2a152077cee1a4547ad751c0b456b54",
+      "purpose": "Selected V6 uncalibrated PyTorch checkpoint"
+    },
+    {
+      "path": "artifacts/hey_tia_recall_head_v6.onnx",
+      "size_bytes": 7406430,
+      "sha256": "08715777c0f0325b7df9c4b8337e35411b9e8f74ad124f8f295288cb42231cbf",
+      "purpose": "Final V6 LiveKit streaming ONNX model"
+    },
+    {
+      "path": "artifacts/SHA256SUMS.txt",
+      "size_bytes": 352,
+      "sha256": "f50e21528345a3648eaaef6145d8a44ccd20d838e008f393b5c6c9a275c5c350",
+      "purpose": "Checksums for final artifacts and required V4 starting checkpoint"
+    },
+    {
+      "path": "configs/training_config.json",
+      "size_bytes": 2062,
+      "sha256": "70da0aa587dc3d9f4baca428d8214fa2d27ac81ce4b4261974cb380bc3045a1d",
+      "purpose": "Exact training configuration extracted from final protocol"
+    },
+    {
+      "path": "docs/dataset_manifest_example.jsonl",
+      "size_bytes": 280,
+      "sha256": "4f60034fc0ebd6c816de45037a4a1e23bb8b40898adc3f90de99c11a74557cc8",
+      "purpose": "Synthetic non-audio dataset manifest example"
+    },
+    {
+      "path": "docs/dataset_manifest_schema.json",
+      "size_bytes": 944,
+      "sha256": "a95e716431c76188b3590fa0f52ed4edebeb8bdfc60298df6b0542c8bd2fa9d5",
+      "purpose": "JSON Schema for accepted dataset manifest rows"
+    },
+    {
+      "path": "docs/dependency_closure.json",
+      "size_bytes": 2841,
+      "sha256": "0d374558420b6c6ebcc63862dfc36e1e020cf1bb266e1e47eaf619ba0f406f46",
+      "purpose": "Audited local import/dependency closure and omitted runtime inputs"
+    },
+    {
+      "path": "docs/package_manifest_schema.json",
+      "size_bytes": 1101,
+      "sha256": "d556f002dcfd04fee978e2344d5845665cc5452a37fd6501ca513f02ea57fb03",
+      "purpose": "JSON Schema for the original package manifest"
+    },
+    {
+      "path": "docs/provenance/GPU_TRAINING_HANDOFF_V1.md",
+      "size_bytes": 7344,
+      "sha256": "49aa6f975e1059dd5927988404e9d43dcd5a6a48085e38b69f5fb9a72999bc98",
+      "purpose": "Original project/handoff provenance documentation"
+    },
+    {
+      "path": "docs/provenance/NEW_CHAT_PROMPT_GPU_TRAINING_V1.md",
+      "size_bytes": 3090,
+      "sha256": "8e3cc411f30365f121b7c1d5e0eb37928c083b67c9c0d03638dd11818f345f6a",
+      "purpose": "Original project/handoff provenance documentation"
+    },
+    {
+      "path": "docs/provenance/ORIGINAL_DOCUMENT_HASHES.json",
+      "size_bytes": 1117,
+      "sha256": "539f611ab89fe9394f6e16e0714af9d0eb57ead910fceb1d0e5ae7765a26a0a6",
+      "purpose": "Original and normalized provenance document hashes"
+    },
+    {
+      "path": "docs/provenance/RECALL_HEAD_V4.md",
+      "size_bytes": 21915,
+      "sha256": "9c0aa63edbf3afce49f0f70c71f70487d13127f2ed2ab87b77db1405eaef554b",
+      "purpose": "Original project/handoff provenance documentation"
+    },
+    {
+      "path": "docs/source_hash_verification.json",
+      "size_bytes": 1925,
+      "sha256": "590f0654fd69634974bbb52b201f7d606bd7ac2149c4db53b69006f6a8077bc9",
+      "purpose": "Machine-generated source, augmentation, and artifact hash comparisons"
+    },
+    {
+      "path": "environment/COMMANDS.md",
+      "size_bytes": 4071,
+      "sha256": "6d128e39c96e324c69ce5fd0092e732448d04c0f733e93d694ff45dde14d9e9e",
+      "purpose": "Portable exact validation, preflight, smoke, training, evaluation/export, and ONNX commands"
+    },
+    {
+      "path": "environment/ONNX_VALIDATION.json",
+      "size_bytes": 678,
+      "sha256": "b424a4cfd8ece1553d93b537efebfe70eda9868061b17b2189d36b8ca6a67956",
+      "purpose": "Current structural/runtime-load check and historical parity result"
+    },
+    {
+      "path": "environment/pip-freeze.txt",
+      "size_bytes": 2803,
+      "sha256": "6566d2e51a1151bc2a7f2c75c64974abb712b99213e3393390fe91a9d7cfcc36",
+      "purpose": "Forensic full environment package freeze"
+    },
+    {
+      "path": "environment/requirements-direct.txt",
+      "size_bytes": 292,
+      "sha256": "83b5fd120d35f8629306dd19610cc95ffbb9137dbc1b65f6983b902080c17725",
+      "purpose": "Portable pinned direct Python requirements"
+    },
+    {
+      "path": "environment/system_info.json",
+      "size_bytes": 1040,
+      "sha256": "9974425cec97142bbab9e03eeafb50addf57e244e4654351ac4841ba377cd937",
+      "purpose": "Python, OS, GPU, CUDA, PyTorch, ONNX Runtime, and package versions"
+    },
+    {
+      "path": "environment/TEST_RESULTS.txt",
+      "size_bytes": 844,
+      "sha256": "b81db73582fed5842b12fac9110d7058bed7fa0c5d0d101627dec6feb0d83d5f",
+      "purpose": "Original and copied-source test results"
+    },
+    {
+      "path": "environment/VALIDATION_RESULTS.txt",
+      "size_bytes": 1280,
+      "sha256": "0382166e86388e68d01551623c3539267e12b0388185354c06f8ecde54080fb7",
+      "purpose": "Summary of all handoff validation checks"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 10599,
+      "sha256": "2f38e4dbe0e04ef2f0608a9546900a030fe56ce1a5ccbf0252e3053fcc24c515",
+      "purpose": "Primary handoff documentation"
+    },
+    {
+      "path": "run_record/final/baseline_development.json",
+      "size_bytes": 272112,
+      "sha256": "569bc65f00762bfaaeb0655e9ee1efb3007835c5dffea695e568fd4f244234cb",
+      "purpose": "Starting-checkpoint clean/noisy development metrics"
+    },
+    {
+      "path": "run_record/final/completion.json",
+      "size_bytes": 950,
+      "sha256": "0594d3d9f614ee6b3e139eea2dfe5963555bbd4e3af2c71ad171117051a3b2ab",
+      "purpose": "Final status, model hashes, changed tensors, and parity result"
+    },
+    {
+      "path": "run_record/final/dataset_validation.json",
+      "size_bytes": 1171,
+      "sha256": "0a68cd741fd5b51e8a6d564b6bc7a16f597307c11146afeb3baa28faebaadfe2",
+      "purpose": "Unmodified final run integrity validation record"
+    },
+    {
+      "path": "run_record/final/history.json",
+      "size_bytes": 76777,
+      "sha256": "18ef1bfd7c5d512800fef7bfc02fe965c4b93111cd2dcaae2b8ab412ccee1319",
+      "purpose": "All periodic final-run development evaluations"
+    },
+    {
+      "path": "run_record/final/integrity_full.json",
+      "size_bytes": 927,
+      "sha256": "665e62bbba77854d9e57a7fd8042598b8785d6d669083b52a25a609fb45e7768",
+      "purpose": "Original full physical-hash integrity pass"
+    },
+    {
+      "path": "run_record/final/protocol.json",
+      "size_bytes": 6565,
+      "sha256": "acbdb55fe598b0ec904ab9ce00aff96cec746571f95d10c5a525620dbdb547fb",
+      "purpose": "Unmodified final run protocol and exact source/config hashes"
+    },
+    {
+      "path": "run_record/final/REPORT.md",
+      "size_bytes": 328,
+      "sha256": "26e73484e7fdd4f101db87017c0448720cb30131e90cf277fe8ef951ff84e955",
+      "purpose": "Unmodified final candidate status report"
+    },
+    {
+      "path": "run_record/final/run.log",
+      "size_bytes": 71417,
+      "sha256": "36b9f330c4b0f921520ac8283f85c51d045774b8baa4ec61d7f43fdb99a28090",
+      "purpose": "Unmodified full training log"
+    },
+    {
+      "path": "run_record/final/sampling.json",
+      "size_bytes": 314,
+      "sha256": "ce6faf9bfd63ee5e5e56c0cf80ab4854f5a42ef404bb90d8de0bacf20179351f",
+      "purpose": "Final training sampling counts"
+    },
+    {
+      "path": "run_record/final/selected.json",
+      "size_bytes": 3509,
+      "sha256": "c0caeab427db1bdb8370b1e3036f8201c1dc9a5f29f44e7d9c20de33e9037fae",
+      "purpose": "Selected checkpoint metrics and eligibility result"
+    },
+    {
+      "path": "run_record/final/split_manifest.jsonl",
+      "size_bytes": 48308233,
+      "sha256": "5797157ca7ae77ede080e0dfd60a758fa3dedb528494648166a7d3b535a75d88",
+      "purpose": "Complete enriched deterministic fit/development split used by final run"
+    },
+    {
+      "path": "run_record/final/split_summary.json",
+      "size_bytes": 2022,
+      "sha256": "eb638ab750bcc62a78638030fd44a6dd56400f143f2f53c3194d97443e072b06",
+      "purpose": "Final split and deduplication summary"
+    },
+    {
+      "path": "run_record/preflight/completion.json",
+      "size_bytes": 463,
+      "sha256": "42cf6e298f4a84a98aaf0d7ac32600ebf4f59a4717212267594b134c1c6eb4b3",
+      "purpose": "Unmodified successful zero-update preflight record"
+    },
+    {
+      "path": "run_record/preflight/protocol.json",
+      "size_bytes": 6577,
+      "sha256": "e0a05d483ac73b9de965c289a518d9aea882d86f649f281aee0e1a36a4fecb53",
+      "purpose": "Unmodified successful zero-update preflight record"
+    },
+    {
+      "path": "run_record/preflight/run.log",
+      "size_bytes": 720,
+      "sha256": "0434fc9188f9cf85426f9a1319d37ec5352d600be7593eecb23a255c40fb641b",
+      "purpose": "Unmodified successful zero-update preflight record"
+    },
+    {
+      "path": "run_record/smoke/completion.json",
+      "size_bytes": 947,
+      "sha256": "6d30009fa6c8644a5b24f6000620195d84addf1a6fdeccf6cfbd3a8d0d2998e3",
+      "purpose": "Unmodified successful 25-step timing smoke record"
+    },
+    {
+      "path": "run_record/smoke/protocol.json",
+      "size_bytes": 6577,
+      "sha256": "1ee2cb751cfb02023870a63eb5f2290fb6787fd6f7c949a0a898f2d6402ff4df",
+      "purpose": "Unmodified successful 25-step timing smoke record"
+    },
+    {
+      "path": "run_record/smoke/run.log",
+      "size_bytes": 1487,
+      "sha256": "aab08c2315d40c8a99cf8b926553a7e5cc24dc4e5fc3400762cf1a98c5793573",
+      "purpose": "Unmodified successful 25-step timing smoke record"
+    },
+    {
+      "path": "run_record/smoke/sampling.json",
+      "size_bytes": 291,
+      "sha256": "668a148cce8b7ddb04a0c9fcbee99a77d73f5673bfba698a7e8f8ca008904bcc",
+      "purpose": "Unmodified successful 25-step timing smoke record"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 6681,
+      "sha256": "661c05a502d1059eae4387152e1acf1605668105f019c49a1a7e79aaa5613505",
+      "purpose": "Standard SHA-256 list for all payload files present before MANIFEST.json"
+    },
+    {
+      "path": "source/package_root/PACKAGE_MANIFEST.json",
+      "size_bytes": 12157627,
+      "sha256": "2efb8e2792ce825e46506db080028fe55e94f290351aafd2137d04a5c195ab71",
+      "purpose": "Original package integrity inventory referenced by V6"
+    },
+    {
+      "path": "source/package_root/project/accepted_dataset_v1/manifest.jsonl",
+      "size_bytes": 17574205,
+      "sha256": "6ac3065181dab5c6c24948aee6b631be2c4b1a696bf54e1605719978ec410478",
+      "purpose": "Original full non-audio dataset manifest"
+    },
+    {
+      "path": "source/package_root/project/derived/recall_head_v4/run_20261117_042910_c350e5/best_uncalibrated.pt",
+      "size_bytes": 7354627,
+      "sha256": "e9214581c847ba33c8ba67e4e5ead3d69ba96fc686e37d2bca4909034daf6cf8",
+      "purpose": "Required V4 starting model and frozen teacher checkpoint"
+    },
+    {
+      "path": "source/package_root/project/derived/recall_head_v4/run_20261117_042910_c350e5/human_split.json",
+      "size_bytes": 70212,
+      "sha256": "5b4811723cefe2d6800f4e9427038b6dd68f724756e664e7e0449d09c8eac22e",
+      "purpose": "Required V4 personal fit/development assignment and timing metadata"
+    },
+    {
+      "path": "source/package_root/project/manual_voice_tools.py",
+      "size_bytes": 14452,
+      "sha256": "5cbab76c084d409a374f72b8f94d9ae7fca661c1e21c815de473a3208ed9c9e6",
+      "purpose": "Local score_clip helper used for ONNX/runtime parity"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/__init__.py",
+      "size_bytes": 79,
+      "sha256": "93e420f4dbae6c43a4e77a216c06fa890a55aa13bb38a8f42158c171ad50221c",
+      "purpose": "Local dependency package initializer"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/common.py",
+      "size_bytes": 2193,
+      "sha256": "d024b4b74037ee317196d141eb4e805e96f23d1f9bc80ac11463a4738a69afe8",
+      "purpose": "Shared model loading, constants, determinism, and hashing dependency"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/evaluation.py",
+      "size_bytes": 3968,
+      "sha256": "ccd0d58cce095bba580ae9f14b0a62f3cac88e791d9b4bd59dda099f9aa4b916",
+      "purpose": "Shared development scoring and metric dependency"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/features.py",
+      "size_bytes": 3043,
+      "sha256": "edb41eb0534ce5d3aad318a5479c8e216624166b4afa707f969f1539bd5e3ac7",
+      "purpose": "Transitively imported shared feature module"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/train_head.py",
+      "size_bytes": 9037,
+      "sha256": "c9b7a124096b14638412842a8ecb1e094ebb95949bdaac93e1222b570e2157c2",
+      "purpose": "Shared compact-metric dependency imported by V6"
+    },
+    {
+      "path": "source/package_root/project/recall_head_v6_data.py",
+      "size_bytes": 19998,
+      "sha256": "d574d029cb99ee3f51ebdde5b83a8539bf4ffda0ff879738ab3335579c9e2eed",
+      "purpose": "Byte-identical V6 dataset adapter, validation, deduplication, and split code"
+    },
+    {
+      "path": "source/package_root/project/train_recall_head_v6.py",
+      "size_bytes": 38818,
+      "sha256": "34b066f7caed35b00ad527c7f047768d8a7a7cc0d03f9f10994fd0821d723f0a",
+      "purpose": "Byte-identical V6 trainer, preflight, smoke, evaluation, selection, export, and parity code"
+    },
+    {
+      "path": "source/package_root/project/training_handoff_metadata/azure_production_manifest.csv",
+      "size_bytes": 30351394,
+      "sha256": "b3bb1458d60dab64e296616eb67de98c6cbb6dc47050104273be89d2a0563713",
+      "purpose": "Non-audio adapter metadata input"
+    },
+    {
+      "path": "source/package_root/project/training_handoff_metadata/livekit_metadata.parquet",
+      "size_bytes": 689192,
+      "sha256": "fbe7f4bd3a61be7b0826e4da368a33edfc14822377f5ed23718198fc696a9b6b",
+      "purpose": "Non-audio adapter metadata input"
+    },
+    {
+      "path": "source/package_root/project/training_handoff_metadata/new_samples_provisional_not_shortlisted.jsonl",
+      "size_bytes": 4511071,
+      "sha256": "eab763444423889fa8b31ff808628eff72f6069b46f27ccb4b79950f37ff2216",
+      "purpose": "Non-audio adapter metadata input"
+    },
+    {
+      "path": "source/package_root/project/training_handoff_metadata/personal_session.json",
+      "size_bytes": 120026,
+      "sha256": "5b234d12cbba21a7f8df59afb934fc76209f3590ff561b5a6087e0fe67749fe4",
+      "purpose": "Non-audio adapter metadata input"
+    },
+    {
+      "path": "source/vendor_reference/livekit_wakeword_2.1.2/augment.py",
+      "size_bytes": 11300,
+      "sha256": "c1dd74162caf3b7f903289de5c1fcd8255504c00ec1795caf5a8057f9849b964",
+      "purpose": "Exact third-party LiveKit augmentation source used by the historical run"
+    },
+    {
+      "path": "source/vendor_reference/livekit_wakeword_2.1.2/LICENSE",
+      "size_bytes": 11342,
+      "sha256": "dc13336d128c111a6f4cfc36e21b00b210a0fdbc6d219061270596aa9fb87bd1",
+      "purpose": "License for included LiveKit vendor reference source"
+    },
+    {
+      "path": "tests/test_manual_voice_tools.py",
+      "size_bytes": 4667,
+      "sha256": "f4ee0987c1d18925b74f1e62ff40e1cb0e2883e88224e70ce1fa13aebfff7d86",
+      "purpose": "Parity helper and manual voice utility source tests"
+    },
+    {
+      "path": "tests/test_recall_head_v6_data.py",
+      "size_bytes": 2644,
+      "sha256": "b6609bff549e037e0ebdcd7f91f69f55e9429a85a0bff3ccc91b2feb6abe2e96",
+      "purpose": "V6 adapter, deduplication, and deterministic split tests"
+    },
+    {
+      "path": "tests/test_recall_head_v6.py",
+      "size_bytes": 3776,
+      "sha256": "6e4261dde247ce43951365bc05adf828d2e8190552d623dcb3d47febf3fbd245",
+      "purpose": "V6 loss, gradient, and acceptance-gate source tests"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "candidate_ready_for_new_live_test",
+  "steps": 5000,
+  "best_step": 5000,
+  "seconds": 2968.438,
+  "candidate_sha256": "08715777c0f0325b7df9c4b8337e35411b9e8f74ad124f8f295288cb42231cbf",
+  "checkpoint_sha256": "378deefc1f3db676d70d94d42f5933a4f2a152077cee1a4547ad751c0b456b54",
+  "onnx_runtime_parity_max_error": 1.9431114196777344e-05,
+  "changed_trainable_tensors": [
+    "head.conv.0.weight",
+    "head.conv.0.bias",
+    "head.conv.1.weight",
+    "head.conv.1.bias",
+    "head.conv.3.weight",
+    "head.conv.3.bias",
+    "head.conv.4.weight",
+    "head.conv.4.bias",
+    "head.conv.6.weight",
+    "head.conv.6.bias",
+    "head.conv.7.weight",
+    "head.conv.7.bias",
+    "head.attention.in_proj_weight",
+    "head.attention.in_proj_bias",
+    "head.attention.out_proj.weight",
+    "head.attention.out_proj.bias",
+    "head.attn_norm.weight",
+    "head.attn_norm.bias"
+  ],
+  "android_changed": false
+}

@@ -1,0 +1,12 @@
+{
+  "model_id": "hey_tia_recall_head_v6",
+  "source": "hey_tia_recall_head_v6.onnx",
+  "bytes": 7406430,
+  "sha256": "08715777c0f0325b7df9c4b8337e35411b9e8f74ad124f8f295288cb42231cbf",
+  "sample_rate_hz": 16000,
+  "frame_samples": 1280,
+  "frame_milliseconds": 80,
+  "default_threshold": 0.5,
+  "debounce_seconds": 2.0,
+  "copied_at_utc": "2026-11-24T07:27:43.7567533Z"
+}

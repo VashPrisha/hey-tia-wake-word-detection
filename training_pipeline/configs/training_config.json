@@ -1,0 +1,97 @@
+{
+  "source": "run_record/final/protocol.json",
+  "source_protocol_sha256": "acbdb55fe598b0ec904ab9ce00aff96cec746571f95d10c5a525620dbdb547fb",
+  "seed": 1711,
+  "steps": 5000,
+  "planned_full_steps": 5000,
+  "eval_every": 250,
+  "train_config": {
+    "steps": 5000,
+    "n_pos": 64,
+    "n_adv": 64,
+    "n_speech": 96,
+    "n_noise": 32,
+    "lr_head": 0.0001,
+    "lr_encoder": 0.0001,
+    "ft_top_blocks": 0,
+    "kd_weight": 1.0,
+    "kd_temp": 2.0,
+    "weight_decay": 0.01,
+    "warmup": 500,
+    "neg_weight": [
+      1.0,
+      4.0
+    ],
+    "ema": 0.999,
+    "p_speed": 0.7,
+    "speed": [
+      0.8,
+      1.2
+    ],
+    "aug": {
+      "p_rir": 0.5,
+      "p_noise": 0.85,
+      "snr_db": [
+        -5.0,
+        25.0
+      ],
+      "p_babble": 0.15,
+      "p_eq": 0.3,
+      "p_bandlimit": 0.35,
+      "p_clip": 0.05,
+      "level_dbfs": [
+        -40.0,
+        -2.0
+      ],
+      "p_codec": 0.25,
+      "p_highpass": 0.5,
+      "highpass_hz": [
+        80.0,
+        400.0
+      ],
+      "p_quiet": 0.25,
+      "quiet_dbfs": [
+        -65.0,
+        -40.0
+      ],
+      "p_device_noise": 0.9,
+      "device_noise_dbfs": [
+        -95.0,
+        -70.0
+      ],
+      "quantize": true,
+      "p_party": 0.3,
+      "party_talkers": [
+        2,
+        4
+      ],
+      "party_sir_db": [
+        5.0,
+        15.0
+      ]
+    },
+    "workers": 6,
+    "seed": 1711
+  },
+  "frozen": [
+    "encoder",
+    "norm",
+    "head.out"
+  ],
+  "trainable_scope": "internal head.* excluding head.out.*",
+  "calibration": [
+    3.750000009536743,
+    2.0
+  ],
+  "threshold": 0.5,
+  "effective_batch_size": 256,
+  "batch_composition": {
+    "positive": 64,
+    "adversarial_slots": 64,
+    "ordinary_speech": 96,
+    "noise": 32
+  },
+  "compute_microbatch": 16,
+  "resampling": "decode masters, downmix to mono, scipy resample_poly to 16 kHz in memory; masters unchanged",
+  "development_noise": "local packaged noise, SHA-seeded segment, deterministic 12 dB SNR"
+}

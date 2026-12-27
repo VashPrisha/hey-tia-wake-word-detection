@@ -1,0 +1,65 @@
+{
+  "entry_points": [
+    "source/package_root/project/train_recall_head_v6.py",
+    "source/package_root/project/recall_head_v6_data.py",
+    "tests/test_recall_head_v6.py",
+    "tests/test_recall_head_v6_data.py",
+    "tests/test_manual_voice_tools.py"
+  ],
+  "local_modules": [
+    {
+      "path": "source/package_root/project/train_recall_head_v6.py",
+      "purpose": "V6 trainer, preflight, smoke, evaluation, checkpoint selection, export, parity"
+    },
+    {
+      "path": "source/package_root/project/recall_head_v6_data.py",
+      "purpose": "Dataset validation, deduplication, deterministic split, metadata enrichment, decoding/resampling"
+    },
+    {
+      "path": "source/package_root/project/manual_voice_tools.py",
+      "purpose": "Function-local score_clip dependency used by ONNX/runtime parity"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/__init__.py",
+      "purpose": "Required package initializer"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/common.py",
+      "purpose": "Model loading, calibration constants, deterministic runtime setup, hashing"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/evaluation.py",
+      "purpose": "Head scoring and development metrics"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/features.py",
+      "purpose": "Imported transitively by train_head.py; V6 does not call its V3 cache builder"
+    },
+    {
+      "path": "source/package_root/project/model_repair_v3/train_head.py",
+      "purpose": "compact metric projection imported by V6"
+    }
+  ],
+  "required_non_audio_inputs": [
+    "source/package_root/PACKAGE_MANIFEST.json",
+    "source/package_root/project/accepted_dataset_v1/manifest.jsonl",
+    "source/package_root/project/training_handoff_metadata/azure_production_manifest.csv",
+    "source/package_root/project/training_handoff_metadata/livekit_metadata.parquet",
+    "source/package_root/project/training_handoff_metadata/new_samples_provisional_not_shortlisted.jsonl",
+    "source/package_root/project/training_handoff_metadata/personal_session.json",
+    "source/package_root/project/derived/recall_head_v4/run_20261117_042910_c350e5/best_uncalibrated.pt",
+    "source/package_root/project/derived/recall_head_v4/run_20261117_042910_c350e5/human_split.json"
+  ],
+  "excluded_runtime_inputs": [
+    "Private accepted_dataset_v1 audio referenced by manifest.jsonl",
+    "derived/mixed_model_v1/cache/pools/noise.npy",
+    "derived/mixed_model_v1/cache/pools/rirs.npy",
+    "derived/mixed_model_v1/cache/negative_speech_files.json and its public dataset payloads",
+    "Generated development feature/record caches"
+  ],
+  "closure_check": {
+    "all_repository_local_imports_present": true,
+    "v4_trainer_imported": false,
+    "missing_local_modules": []
+  }
+}

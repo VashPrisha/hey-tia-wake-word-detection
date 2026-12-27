@@ -1,0 +1,12 @@
+{
+  "livekit|positive": 145,
+  "new_samples|positive": 694,
+  "azure|positive": 753,
+  "azure|speech": 257,
+  "livekit|adversarial": 421,
+  "azure|adversarial": 861,
+  "livekit|speech": 55,
+  "additional_real|positive": 4,
+  "personal|positive": 4,
+  "personal|adversarial": 6
+}

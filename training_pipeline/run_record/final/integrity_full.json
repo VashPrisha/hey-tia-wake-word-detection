@@ -1,0 +1,27 @@
+{
+  "schema": "recall-head-v6-integrity-v1",
+  "status": "passed",
+  "package_manifest_sha256": "2efb8e2792ce825e46506db080028fe55e94f290351aafd2137d04a5c195ab71",
+  "dataset_manifest_sha256": "6ac3065181dab5c6c24948aee6b631be2c4b1a696bf54e1605719978ec410478",
+  "package_files": 54893,
+  "added_files_not_in_original_package_manifest": 50874,
+  "package_bytes": 4021789577,
+  "package_declared_bytes": 4021789577,
+  "manifest_package_hash_links_checked": 54791,
+  "physical_hashes_checked": 54893,
+  "physical_hashes_total": 54893,
+  "full_physical_hash_verification": true,
+  "deduplication": {
+    "manifest_rows": 54791,
+    "unique_audio_sha256": 54597,
+    "duplicate_hash_groups": 78,
+    "duplicate_extra_rows": 194,
+    "cross_label_conflicts": 0
+  },
+  "category_counts_unique": {
+    "adversarial": 29913,
+    "positive": 21184,
+    "speech": 3500
+  },
+  "elapsed_s": 120.64468620000025
+}

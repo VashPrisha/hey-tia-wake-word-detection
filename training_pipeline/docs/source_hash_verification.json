@@ -1,0 +1,39 @@
+{
+  "protocol": "run_record/final/protocol.json",
+  "trainer": {
+    "path": "source/package_root/project/train_recall_head_v6.py",
+    "expected_sha256": "34b066f7caed35b00ad527c7f047768d8a7a7cc0d03f9f10994fd0821d723f0a",
+    "actual_sha256": "34b066f7caed35b00ad527c7f047768d8a7a7cc0d03f9f10994fd0821d723f0a",
+    "matches_protocol": true
+  },
+  "adapter": {
+    "path": "source/package_root/project/recall_head_v6_data.py",
+    "expected_sha256": "d574d029cb99ee3f51ebdde5b83a8539bf4ffda0ff879738ab3335579c9e2eed",
+    "actual_sha256": "d574d029cb99ee3f51ebdde5b83a8539bf4ffda0ff879738ab3335579c9e2eed",
+    "matches_protocol": true
+  },
+  "official_augmentation": {
+    "path": "source/vendor_reference/livekit_wakeword_2.1.2/augment.py",
+    "expected_sha256": "c1dd74162caf3b7f903289de5c1fcd8255504c00ec1795caf5a8057f9849b964",
+    "actual_sha256": "c1dd74162caf3b7f903289de5c1fcd8255504c00ec1795caf5a8057f9849b964",
+    "matches_protocol": true
+  },
+  "starting_checkpoint": {
+    "path": "source/package_root/project/derived/recall_head_v4/run_20261117_042910_c350e5/best_uncalibrated.pt",
+    "expected_sha256": "e9214581c847ba33c8ba67e4e5ead3d69ba96fc686e37d2bca4909034daf6cf8",
+    "actual_sha256": "e9214581c847ba33c8ba67e4e5ead3d69ba96fc686e37d2bca4909034daf6cf8",
+    "matches_protocol": true
+  },
+  "final_checkpoint": {
+    "path": "artifacts/best_uncalibrated.pt",
+    "expected_sha256": "378deefc1f3db676d70d94d42f5933a4f2a152077cee1a4547ad751c0b456b54",
+    "actual_sha256": "378deefc1f3db676d70d94d42f5933a4f2a152077cee1a4547ad751c0b456b54",
+    "matches_completion": true
+  },
+  "final_onnx": {
+    "path": "artifacts/hey_tia_recall_head_v6.onnx",
+    "expected_sha256": "08715777c0f0325b7df9c4b8337e35411b9e8f74ad124f8f295288cb42231cbf",
+    "actual_sha256": "08715777c0f0325b7df9c4b8337e35411b9e8f74ad124f8f295288cb42231cbf",
+    "matches_completion": true
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "timing_smoke_passed",
+  "optimizer_steps": 25,
+  "loss": 0.8540443181991577,
+  "gradient_norm": 0.3673229515552521,
+  "training_elapsed_s": 15.218999999999994,
+  "seconds_per_step": 0.6087599999999997,
+  "estimated_5000_step_training_hours_excluding_evaluation": 0.8454999999999997,
+  "gpu_peak_gb": 1.593333248,
+  "background_stream_filled_samples": 22962889,
+  "changed_trainable_tensors": [
+    "head.conv.0.weight",
+    "head.conv.0.bias",
+    "head.conv.1.weight",
+    "head.conv.1.bias",
+    "head.conv.3.weight",
+    "head.conv.3.bias",
+    "head.conv.4.weight",
+    "head.conv.4.bias",
+    "head.conv.6.weight",
+    "head.conv.6.bias",
+    "head.conv.7.weight",
+    "head.conv.7.bias",
+    "head.attention.in_proj_weight",
+    "head.attention.in_proj_bias",
+    "head.attention.out_proj.weight",
+    "head.attention.out_proj.bias",
+    "head.attn_norm.weight",
+    "head.attn_norm.bias"
+  ]
+}

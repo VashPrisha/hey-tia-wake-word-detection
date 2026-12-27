@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GPU training handoff PACKAGE_MANIFEST",
+  "type": "object",
+  "required": [
+    "accepted_dataset",
+    "bundle_root",
+    "created_at",
+    "file_count_excluding_this_manifest",
+    "files",
+    "schema",
+    "uncompressed_bytes_excluding_this_manifest"
+  ],
+  "properties": {
+    "accepted_dataset": {"type": "object"},
+    "bundle_root": {"type": "string"},
+    "created_at": {"type": "string"},
+    "file_count_excluding_this_manifest": {"type": "integer", "minimum": 0},
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["bytes", "path", "sha256"],
+        "properties": {
+          "bytes": {"type": "integer", "minimum": 0},
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "schema": {"type": "string"},
+    "uncompressed_bytes_excluding_this_manifest": {"type": "integer", "minimum": 0}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,42 @@
+{
+  "captured_local_date": "2026-11-25",
+  "operating_system": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.22631",
+    "build_number": "22631",
+    "architecture": "64-bit"
+  },
+  "python": "3.12.16 | packaged by conda-forge | MSC v.1944 64 bit (AMD64)",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3060",
+    "driver_version": "610.88",
+    "memory_total_mib": 12288,
+    "compute_capability": "8.6"
+  },
+  "pytorch": {
+    "version": "2.11.0+cu126",
+    "cuda_runtime": "12.6",
+    "cuda_available": true,
+    "cudnn_version": 91002
+  },
+  "onnx_runtime": {
+    "version": "1.32.0",
+    "device": "CPU",
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "packages": {
+    "livekit-wakeword": "2.1.2",
+    "livekit-wakeword-bench": "0.1.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "onnx": "1.23.2",
+    "pytest": "9.2.0"
+  },
+  "pip_check": "No broken requirements found."
+}

@@ -1,0 +1,54 @@
+{
+  "deduplication": {
+    "manifest_rows": 54791,
+    "unique_audio_sha256": 54597,
+    "duplicate_hash_groups": 78,
+    "duplicate_extra_rows": 194,
+    "cross_label_conflicts": 0
+  },
+  "split": {
+    "schema": "recall-head-v6-split-v1",
+    "seed": 1711,
+    "namespace": "recall-head-v6-split-v1",
+    "development_fraction": 0.2,
+    "unique_rows": 54597,
+    "fit": 43677,
+    "development": 10920,
+    "by_role_category": {
+      "development|adversarial": 5983,
+      "development|positive": 4237,
+      "development|speech": 700,
+      "fit|adversarial": 23930,
+      "fit|positive": 16947,
+      "fit|speech": 2800
+    },
+    "by_role_source_category": {
+      "development|additional_real|positive": 7,
+      "development|azure|adversarial": 3962,
+      "development|azure|positive": 1999,
+      "development|azure|speech": 600,
+      "development|livekit|adversarial": 2001,
+      "development|livekit|positive": 397,
+      "development|livekit|speech": 100,
+      "development|new_samples|positive": 1829,
+      "development|personal|adversarial": 20,
+      "development|personal|positive": 5,
+      "fit|additional_real|positive": 28,
+      "fit|azure|adversarial": 15848,
+      "fit|azure|positive": 7995,
+      "fit|azure|speech": 2400,
+      "fit|livekit|adversarial": 8002,
+      "fit|livekit|positive": 1586,
+      "fit|livekit|speech": 400,
+      "fit|new_samples|positive": 7318,
+      "fit|personal|adversarial": 80,
+      "fit|personal|positive": 20
+    },
+    "hash_leakage_count": 0,
+    "personal_assignment": "V4 human_split.json preserved by audio SHA-256",
+    "split_sha256": "c13ed487175a22fdee3bd9ed76f0a5ac0c2d1d894c460c7ea8327898d09f8cda"
+  },
+  "dataset_manifest_sha256": "6ac3065181dab5c6c24948aee6b631be2c4b1a696bf54e1605719978ec410478",
+  "package_manifest_sha256": "2efb8e2792ce825e46506db080028fe55e94f290351aafd2137d04a5c195ab71",
+  "v4_checkpoint_sha256": "e9214581c847ba33c8ba67e4e5ead3d69ba96fc686e37d2bca4909034daf6cf8"
+}

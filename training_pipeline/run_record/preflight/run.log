@@ -1,0 +1,19 @@
+Output: C:\Users\User\Desktop\v6_pipeline\hey_tia_gpu_training_handoff_v1[1]-001\hey_tia_gpu_training_handoff_v1\project\derived\recall_head_v6\preflight_20261123_181121_e0ca05
+V6 split: 43677 fit / 10920 development
+Built clean development features 5/5
+{
+  "status": "preflight_passed",
+  "optimizer_steps": 0,
+  "loss": 0.7938663959503174,
+  "gradient_norm": 0.2823498547077179,
+  "supervision": {
+    "bce": 0.0962732869447791,
+    "distillation": 0.17439827788621187,
+    "positions": 17,
+    "microbatch": 16
+  },
+  "onnx_runtime_parity_max_error": 9.417533874511719e-06,
+  "background_speech": "zero fixture; network not tested",
+  "gpu_peak_gb": 1.488273408,
+  "elapsed_s": 96.53200000000015
+}

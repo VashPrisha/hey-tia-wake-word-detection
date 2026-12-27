@@ -1,0 +1,40 @@
+Output: C:\Users\User\Desktop\v6_pipeline\hey_tia_gpu_training_handoff_v1[1]-001\hey_tia_gpu_training_handoff_v1\project\derived\recall_head_v6\smoke_20261124_091808_1b1e55
+V6 split: 43677 fit / 10920 development
+Buffering official training speech; internet may be required.
+smoke step 1/25 loss=0.80643 grad=0.24682
+smoke step 5/25 loss=0.82610 grad=0.28135
+smoke step 10/25 loss=0.82400 grad=0.26256
+smoke step 15/25 loss=0.78451 grad=0.26338
+smoke step 20/25 loss=0.83203 grad=0.25673
+smoke step 25/25 loss=0.85404 grad=0.36732
+{
+  "status": "timing_smoke_passed",
+  "optimizer_steps": 25,
+  "loss": 0.8540443181991577,
+  "gradient_norm": 0.3673229515552521,
+  "training_elapsed_s": 15.218999999999994,
+  "seconds_per_step": 0.6087599999999997,
+  "estimated_5000_step_training_hours_excluding_evaluation": 0.8454999999999997,
+  "gpu_peak_gb": 1.593333248,
+  "background_stream_filled_samples": 22962889,
+  "changed_trainable_tensors": [
+    "head.conv.0.weight",
+    "head.conv.0.bias",
+    "head.conv.1.weight",
+    "head.conv.1.bias",
+    "head.conv.3.weight",
+    "head.conv.3.bias",
+    "head.conv.4.weight",
+    "head.conv.4.bias",
+    "head.conv.6.weight",
+    "head.conv.6.bias",
+    "head.conv.7.weight",
+    "head.conv.7.bias",
+    "head.attention.in_proj_weight",
+    "head.attention.in_proj_bias",
+    "head.attention.out_proj.weight",
+    "head.attention.out_proj.bias",
+    "head.attn_norm.weight",
+    "head.attn_norm.bias"
+  ]
+}

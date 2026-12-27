@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hey Tia accepted_dataset_v1 manifest row",
+  "type": "object",
+  "required": [
+    "bytes",
+    "category",
+    "clip_id",
+    "label",
+    "relative_path",
+    "selection_status",
+    "sha256",
+    "source_corpus"
+  ],
+  "properties": {
+    "bytes": {"type": "integer", "minimum": 1},
+    "category": {"type": "string", "minLength": 1},
+    "clip_id": {"type": "string", "minLength": 1},
+    "label": {"type": "integer", "enum": [0, 1]},
+    "relative_path": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Safe POSIX-style path below accepted_dataset_v1; absolute paths and parent traversal are rejected by the adapter."
+    },
+    "selection_status": {"type": "string", "minLength": 1},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "source_corpus": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": true
+}

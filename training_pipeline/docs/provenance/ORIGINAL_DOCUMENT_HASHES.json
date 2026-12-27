@@ -1,0 +1,26 @@
+{
+  "schema": "provenance-document-hashes-v1",
+  "documents": [
+    {
+      "file": "NEW_CHAT_PROMPT_GPU_TRAINING_V1.md",
+      "original_sha256": "8e3cc411f30365f121b7c1d5e0eb37928c083b67c9c0d03638dd11818f345f6a",
+      "packaged_sha256": "8e3cc411f30365f121b7c1d5e0eb37928c083b67c9c0d03638dd11818f345f6a",
+      "byte_identical": true,
+      "normalization": "None"
+    },
+    {
+      "file": "GPU_TRAINING_HANDOFF_V1.md",
+      "original_sha256": "49aa6f975e1059dd5927988404e9d43dcd5a6a48085e38b69f5fb9a72999bc98",
+      "packaged_sha256": "49aa6f975e1059dd5927988404e9d43dcd5a6a48085e38b69f5fb9a72999bc98",
+      "byte_identical": true,
+      "normalization": "None"
+    },
+    {
+      "file": "RECALL_HEAD_V4.md",
+      "original_sha256": "d25b896caba70805ae8f143091497ddd6d0371f3af06e390ea2750eebf792aba",
+      "packaged_sha256": "9c0aa63edbf3afce49f0f70c71f70487d13127f2ed2ab87b77db1405eaef554b",
+      "byte_identical": false,
+      "normalization": "Replaced one stale absolute Set-Location path with <ORIGINAL_V4_PROJECT_ROOT>; original source file was not modified."
+    }
+  ]
+}

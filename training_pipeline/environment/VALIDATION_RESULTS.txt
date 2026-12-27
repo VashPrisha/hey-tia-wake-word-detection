@@ -1,0 +1,22 @@
+Handoff validation performed without training on 2026-11-25.
+
+- Repository-local Python import closure: passed; no missing local modules.
+- Packaged source tests: 14 passed in 6.13s.
+- JSON files parsed successfully before final manifest creation: 24.
+- JSONL files parsed successfully: 4 files, 118,536 nonblank rows.
+- Included LiveKit metadata Parquet footer/readability: passed; 12,500 rows,
+  1 row group.
+- Included trainer SHA-256 matched final protocol.json: true.
+- Included adapter SHA-256 matched final protocol.json: true.
+- Included LiveKit augmentation source SHA-256 matched final protocol.json: true.
+- Included V4 starting checkpoint SHA-256 matched final protocol.json: true.
+- Final V6 checkpoint and ONNX hashes matched completion.json: true.
+- ONNX checker: passed.
+- ONNX Runtime CPU session creation: passed.
+- Historical audio-based runtime parity maximum error:
+  1.9431114196777344e-05 (required < 1e-4): passed.
+- pip check: no broken requirements found.
+- Credential-pattern scan of authored/source payload: no candidate API keys,
+  access tokens, client secrets, passwords, or bearer authorizations found.
+- Authored portable documentation/configuration contained no absolute Windows
+  user-profile path. Historical run records remain byte-identical.

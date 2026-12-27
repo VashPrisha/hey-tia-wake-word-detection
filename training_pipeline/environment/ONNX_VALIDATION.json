@@ -1,0 +1,26 @@
+{
+  "performed_local_date": "2026-11-25",
+  "model": "../artifacts/hey_tia_recall_head_v6.onnx",
+  "onnx_checker": "passed",
+  "onnx_ir_version": 8,
+  "opset": 17,
+  "onnxruntime_version": "1.32.0",
+  "runtime_session_load": "passed",
+  "runtime_provider": "CPUExecutionProvider",
+  "primary_input": {
+    "name": "chunk",
+    "shape": [1, 1280],
+    "type": "tensor(float)"
+  },
+  "primary_output": {
+    "name": "score",
+    "shape": [1],
+    "type": "tensor(float)"
+  },
+  "historical_audio_runtime_parity": {
+    "source": "../run_record/final/completion.json",
+    "maximum_absolute_error": 0.000019431114196777344,
+    "required_maximum": 0.0001,
+    "passed": true
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "schema": "recall-head-v6",
+  "mode": "preflight",
+  "seed": 1711,
+  "steps": 5000,
+  "planned_full_steps": 5000,
+  "eval_every": 250,
+  "starting_checkpoint": "derived\\recall_head_v4\\run_20261117_042910_c350e5\\best_uncalibrated.pt",
+  "starting_checkpoint_sha256": "e9214581c847ba33c8ba67e4e5ead3d69ba96fc686e37d2bca4909034daf6cf8",
+  "teacher_checkpoint_sha256": "e9214581c847ba33c8ba67e4e5ead3d69ba96fc686e37d2bca4909034daf6cf8",
+  "package_manifest_sha256": "2efb8e2792ce825e46506db080028fe55e94f290351aafd2137d04a5c195ab71",
+  "script_sha256": "34b066f7caed35b00ad527c7f047768d8a7a7cc0d03f9f10994fd0821d723f0a",
+  "data_adapter_sha256": "d574d029cb99ee3f51ebdde5b83a8539bf4ffda0ff879738ab3335579c9e2eed",
+  "official_augmentation_file": "C:\\Users\\User\\Desktop\\v6_pipeline\\hey_tia_gpu_training_handoff_v1[1]-001\\hey_tia_gpu_training_handoff_v1\\project\\.venv_train_v6\\Lib\\site-packages\\livekit\\wakeword_train\\augment.py",
+  "official_augmentation_sha256": "c1dd74162caf3b7f903289de5c1fcd8255504c00ec1795caf5a8057f9849b964",
+  "train_config": {
+    "steps": 5000,
+    "n_pos": 64,
+    "n_adv": 64,
+    "n_speech": 96,
+    "n_noise": 32,
+    "lr_head": 0.0001,
+    "lr_encoder": 0.0001,
+    "ft_top_blocks": 0,
+    "kd_weight": 1.0,
+    "kd_temp": 2.0,
+    "weight_decay": 0.01,
+    "warmup": 500,
+    "neg_weight": [
+      1.0,
+      4.0
+    ],
+    "ema": 0.999,
+    "p_speed": 0.7,
+    "speed": [
+      0.8,
+      1.2
+    ],
+    "aug": {
+      "p_rir": 0.5,
+      "p_noise": 0.85,
+      "snr_db": [
+        -5.0,
+        25.0
+      ],
+      "p_babble": 0.15,
+      "p_eq": 0.3,
+      "p_bandlimit": 0.35,
+      "p_clip": 0.05,
+      "level_dbfs": [
+        -40.0,
+        -2.0
+      ],
+      "p_codec": 0.25,
+      "p_highpass": 0.5,
+      "highpass_hz": [
+        80.0,
+        400.0
+      ],
+      "p_quiet": 0.25,
+      "quiet_dbfs": [
+        -65.0,
+        -40.0
+      ],
+      "p_device_noise": 0.9,
+      "device_noise_dbfs": [
+        -95.0,
+        -70.0
+      ],
+      "quantize": true,
+      "p_party": 0.3,
+      "party_talkers": [
+        2,
+        4
+      ],
+      "party_sir_db": [
+        5.0,
+        15.0
+      ]
+    },
+    "workers": 6,
+    "seed": 1711
+  },
+  "frozen": [
+    "encoder",
+    "norm",
+    "head.out"
+  ],
+  "trainable_scope": "internal head.* excluding head.out.*",
+  "calibration": [
+    3.750000009536743,
+    2.0
+  ],
+  "threshold": 0.5,
+  "effective_batch_size": 256,
+  "batch_composition": {
+    "positive": 64,
+    "adversarial_slots": 64,
+    "ordinary_speech": 96,
+    "noise": 32
+  },
+  "compute_microbatch": 16,
+  "split": {
+    "deduplication": {
+      "manifest_rows": 54791,
+      "unique_audio_sha256": 54597,
+      "duplicate_hash_groups": 78,
+      "duplicate_extra_rows": 194,
+      "cross_label_conflicts": 0
+    },
+    "split": {
+      "schema": "recall-head-v6-split-v1",
+      "seed": 1711,
+      "namespace": "recall-head-v6-split-v1",
+      "development_fraction": 0.2,
+      "unique_rows": 54597,
+      "fit": 43677,
+      "development": 10920,
+      "by_role_category": {
+        "development|adversarial": 5983,
+        "development|positive": 4237,
+        "development|speech": 700,
+        "fit|adversarial": 23930,
+        "fit|positive": 16947,
+        "fit|speech": 2800
+      },
+      "by_role_source_category": {
+        "development|additional_real|positive": 7,
+        "development|azure|adversarial": 3962,
+        "development|azure|positive": 1999,
+        "development|azure|speech": 600,
+        "development|livekit|adversarial": 2001,
+        "development|livekit|positive": 397,
+        "development|livekit|speech": 100,
+        "development|new_samples|positive": 1829,
+        "development|personal|adversarial": 20,
+        "development|personal|positive": 5,
+        "fit|additional_real|positive": 28,
+        "fit|azure|adversarial": 15848,
+        "fit|azure|positive": 7995,
+        "fit|azure|speech": 2400,
+        "fit|livekit|adversarial": 8002,
+        "fit|livekit|positive": 1586,
+        "fit|livekit|speech": 400,
+        "fit|new_samples|positive": 7318,
+        "fit|personal|adversarial": 80,
+        "fit|personal|positive": 20
+      },
+      "hash_leakage_count": 0,
+      "personal_assignment": "V4 human_split.json preserved by audio SHA-256",
+      "split_sha256": "c13ed487175a22fdee3bd9ed76f0a5ac0c2d1d894c460c7ea8327898d09f8cda"
+    },
+    "dataset_manifest_sha256": "6ac3065181dab5c6c24948aee6b631be2c4b1a696bf54e1605719978ec410478",
+    "package_manifest_sha256": "2efb8e2792ce825e46506db080028fe55e94f290351aafd2137d04a5c195ab71",
+    "v4_checkpoint_sha256": "e9214581c847ba33c8ba67e4e5ead3d69ba96fc686e37d2bca4909034daf6cf8"
+  },
+  "integrity": {
+    "schema": "recall-head-v6-integrity-v1",
+    "status": "passed",
+    "package_manifest_sha256": "2efb8e2792ce825e46506db080028fe55e94f290351aafd2137d04a5c195ab71",
+    "dataset_manifest_sha256": "6ac3065181dab5c6c24948aee6b631be2c4b1a696bf54e1605719978ec410478",
+    "package_files": 54893,
+    "added_files_not_in_original_package_manifest": 50874,
+    "package_bytes": 4021789577,
+    "package_declared_bytes": 4021789577,
+    "manifest_package_hash_links_checked": 54791,
+    "physical_hashes_checked": 54893,
+    "physical_hashes_total": 54893,
+    "full_physical_hash_verification": true,
+    "deduplication": {
+      "manifest_rows": 54791,
+      "unique_audio_sha256": 54597,
+      "duplicate_hash_groups": 78,
+      "duplicate_extra_rows": 194,
+      "cross_label_conflicts": 0
+    },
+    "category_counts_unique": {
+      "adversarial": 29913,
+      "positive": 21184,
+      "speech": 3500
+    },
+    "elapsed_s": 120.64468620000025,
+    "reused_report": "C:\\Users\\User\\Desktop\\v6_pipeline\\hey_tia_gpu_training_handoff_v1[1]-001\\hey_tia_gpu_training_handoff_v1\\project\\derived\\recall_head_v6\\integrity_full.json",
+    "current_structural_recheck_elapsed_s": 61.238488800000596
+  },
+  "resampling": "decode masters, downmix to mono, scipy resample_poly to 16 kHz in memory; masters unchanged",
+  "development_noise": "local packaged noise, SHA-seeded segment, deterministic 12 dB SNR",
+  "limitations": [
+    "Development is checkpoint-selection data, not a blind test",
+    "Personal development represents one speaker/session",
+    "Synthetic/provisional positive labels retain the handoff caveats",
+    "Official streamed background speech is not bitwise reproducible"
+  ]
+}

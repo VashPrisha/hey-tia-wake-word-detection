@@ -1,0 +1,20 @@
+Source-level validation performed without starting training on 2026-11-25.
+
+Command:
+python -m pytest -q tests/test_recall_head_v6_data.py tests/test_recall_head_v6.py tests/test_manual_voice_tools.py
+
+Result:
+..............                                                           [100%]
+14 passed in 5.72s
+
+Python compilation also passed for the trainer, adapter, manual parity helper,
+and all included model_repair_v3 dependency modules.
+
+The copied package was then tested in place with PYTHONPATH pointing only at
+source/package_root/project and bytecode/cache creation disabled:
+
+..............                                                           [100%]
+14 passed in 6.13s
+
+Direct imports of the trainer, adapter, manual parity helper, and every included
+model_repair_v3 dependency module also passed with no missing local import.
